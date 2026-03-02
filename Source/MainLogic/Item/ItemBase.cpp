@@ -1,0 +1,11 @@
+#include "ItemBase.h"
+
+AItemBase::AItemBase()
+{
+	PrimaryActorTick.bCanEverTick = false;
+}
+
+void AItemBase::BeginPlay()
+{
+	Super::BeginPlay();
+}
